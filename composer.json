@@ -13,6 +13,6 @@
         }
     },
     "replace": {
-        "ibexa/i18n": "*"
+        "ibexa/i18n": "^6.0"
     }
 }
