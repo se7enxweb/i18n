@@ -3,7 +3,7 @@
 # and synchronize-translations.sh. Usage: bash bin/translation-scripts.test.sh
 #
 # Every test builds a throwaway project with packages in vendor/ibexa and a copy of the scripts
-# in vendor/ibexa/i18n/bin. Composer and the Symfony console are replaced with fake ones: composer logs
+# in vendor/se7enxweb/i18n/bin. Composer and the Symfony console are replaced with fake ones: composer logs
 # its arguments and "installs" the required packages, the console answers the extraction dry run from
 # the files of the test. Nothing outside the temporary directory is touched.
 set -uo pipefail
@@ -24,7 +24,7 @@ CURRENT_TEST=""
 
 new_project() {
   PROJECT="$WORK_DIR/project-$RANDOM$RANDOM"
-  I18N="$PROJECT/vendor/ibexa/i18n"
+  I18N="$PROJECT/vendor/se7enxweb/i18n"
   mkdir -p "$I18N/bin" "$PROJECT/vendor/composer" "$PROJECT/fake-bin" "$PROJECT/bin" "$PROJECT/extraction"
   copy_scripts "$I18N/bin"
   touch "$PROJECT/bin/console"
@@ -178,7 +178,7 @@ source_file() {
   local directory="$PROJECT/vendor/ibexa/$package/src/bundle/Resources/translations"
 
   if [[ "$package" == "core" ]]; then
-    directory="$PROJECT/vendor/ibexa/core/src/bundle/Core/Resources/translations"
+    directory="$PROJECT/vendor/se7enxweb/exponential-platform-dxp-core/src/bundle/Core/Resources/translations"
   fi
   mkdir -p "$directory"
   echo "$content" > "$directory/$name"
