@@ -247,7 +247,7 @@ translations_dir() {
   local package="$1"
 
   if [[ "$package" == "core" ]]; then
-    printf '%s\n' "$BASE_DIR/vendor/ibexa/core/src/bundle/Core/Resources/translations"
+    printf '%s\n' "$BASE_DIR/vendor/se7enxweb/exponential-platform-dxp-core/src/bundle/Core/Resources/translations"
   else
     printf '%s\n' "$BASE_DIR/vendor/ibexa/$package/src/bundle/Resources/translations"
   fi
