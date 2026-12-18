@@ -26,6 +26,11 @@
         <target state="new">Cannot update blocks preview</target>
         <note>key: block.cannot_update</note>
       </trans-unit>
+      <trans-unit id="685e17da8aa7f54c0c1f0e70b7e3b8596122c49f" resname="block.cannot_update.open_profiler">
+        <source>Open profiler</source>
+        <target state="new">Open profiler</target>
+        <note>key: block.cannot_update.open_profiler</note>
+      </trans-unit>
       <trans-unit id="e3a84a88a015eacebbeff73fba50a2c41ad69946" resname="block.copy">
         <source>Copy</source>
         <target state="new">Copy</target>
@@ -131,9 +136,14 @@
         <target state="new">Select content</target>
         <note>key: config_form.widgets.schedule.udw.title</note>
       </trans-unit>
+      <trans-unit id="c10203f39abb1a16061affd65843605c3df7b880" resname="config_panel.fields_notice">
+        <source>Changes will be applied when the draft is saved.</source>
+        <target state="new">Changes will be applied when the draft is saved.</target>
+        <note>key: config_panel.fields_notice</note>
+      </trans-unit>
       <trans-unit id="a9aa3e78a3043fde0dfe4b2a53704481c8258251" resname="config_panel.save_and_close">
-        <source>Save and close</source>
-        <target state="new">Save and close</target>
+        <source>Submit</source>
+        <target state="new">Submit</target>
         <note>key: config_panel.save_and_close</note>
       </trans-unit>
       <trans-unit id="5a88a93c8b1cd819dc183fcd3b252b24acbe487b" resname="config_popup.close.label">
@@ -260,11 +270,6 @@
         <source>How builder works</source>
         <target state="new">How builder works</target>
         <note>key: settings.popup.title</note>
-      </trans-unit>
-      <trans-unit id="3757c8d49f2f414947ad6e44afc53498b4474d55" resname="sidebar.title">
-        <source>Elements</source>
-        <target state="new">Elements</target>
-        <note>key: sidebar.title</note>
       </trans-unit>
       <trans-unit id="4b8c13f811dc9e5093557dff59b266355bb5197f" resname="structure.action.configuration">
         <source>Configuration</source>

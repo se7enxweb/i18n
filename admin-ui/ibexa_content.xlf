@@ -36,6 +36,11 @@
         <target state="new">Content item '%name%' hidden.</target>
         <note>key: content.hide.success</note>
       </trans-unit>
+      <trans-unit id="fb19ae886e63bac3aa3b851ac00aae8a3b777992" resname="content.in_trash">
+        <source>In Trash</source>
+        <target state="new">In Trash</target>
+        <note>key: content.in_trash</note>
+      </trans-unit>
       <trans-unit id="d773dd487e4e5467fd20fc4fc4987eba33eaf1b7" resname="content.main_language_update.success">
         <source>Main language for '%name%' updated.</source>
         <target state="new">Main language for '%name%' updated.</target>
@@ -81,11 +86,6 @@
         <target state="new">Saving</target>
         <note>key: content_edit.autosave.status_saving.message</note>
       </trans-unit>
-      <trans-unit id="750bead6705b295c7b7d66c27b2768c1b9329ed5" resname="editing_details">
-        <source>Location: %location%</source>
-        <target state="new">Location: %location%</target>
-        <note>key: editing_details</note>
-      </trans-unit>
       <trans-unit id="f7854a70e37ed1a89ba0b4aa7937c586661ef300" resname="embedded_items.action.edit">
         <source>Edit</source>
         <target state="new">Edit</target>
@@ -95,6 +95,11 @@
         <source>Go to content</source>
         <target state="new">Go to content</target>
         <note>key: embedded_items.action.go_to_label</note>
+      </trans-unit>
+      <trans-unit id="a48aa7f4812d8330514a95270803bbb67cb6c65a" resname="embedded_items.action.go_to_product_label">
+        <source>Go to product</source>
+        <target state="new">Go to product</target>
+        <note>key: embedded_items.action.go_to_product_label</note>
       </trans-unit>
       <trans-unit id="f6ae7078e77f584ad00c8003405ca11dc57c4d56" resname="preview_header.back">
         <source>Close</source>
@@ -110,6 +115,16 @@
         <source>Sending '%content%' and its %children_count% Content item(s) to Trash will also send the sub-items of this Location to Trash.</source>
         <target state="new">Sending '%content%' and its %children_count% Content item(s) to Trash will also send the sub-items of this Location to Trash.</target>
         <note>key: trash_container.modal.message_main</note>
+      </trans-unit>
+      <trans-unit id="7725a66429a424d678f7bd9a382abbb92c4cf473" resname="user.delete.error.failed">
+        <source>Deleting user failed.</source>
+        <target state="new">Deleting user failed.</target>
+        <note>key: user.delete.error.failed</note>
+      </trans-unit>
+      <trans-unit id="cc496766defa1426a0fb8680576b6af042b38705" resname="user.delete.error.no_main_location">
+        <source>Deleting user failed. User has no main location.</source>
+        <target state="new">Deleting user failed. User has no main location.</target>
+        <note>key: user.delete.error.no_main_location</note>
       </trans-unit>
       <trans-unit id="4492a79e25635e7612f98971e02b4d0e6a408394" resname="user.delete.success">
         <source>User with login '%login%' deleted.</source>

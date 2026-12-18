@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<xliff xmlns:jms="urn:jms:translation" xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:jms="urn:jms:translation" version="1.2">
   <file source-language="en" target-language="de" datatype="plaintext" original="not.available">
     <header>
       <tool tool-id="JMSTranslationBundle" tool-name="JMSTranslationBundle" tool-version="1.1.0-DEV"/>
@@ -36,13 +36,18 @@
         <target state="translated">URL</target>
         <note>key: ibexa.fieldtype_page.block.banner.attributes.url.name</note>
       </trans-unit>
+      <trans-unit resname="ibexa.fieldtype_page.block.banner.description">
+        <source>Displays a full-width promotional banner with an image, heading and link.</source>
+        <target state="new">Displays a full-width promotional banner with an image, heading and link.</target>
+        <note>key: ibexa.fieldtype_page.block.banner.description</note>
+      </trans-unit>
       <trans-unit id="68f7aa1634d3850521e43067838322b59d0a0257" resname="ibexa.fieldtype_page.block.banner.name">
         <source>Banner</source>
         <target state="translated">Banner</target>
         <note>key: ibexa.fieldtype_page.block.banner.name</note>
       </trans-unit>
       <trans-unit id="44b4a616f512ddaa64a43464a1301ceff901bfc9" resname="ibexa.fieldtype_page.block.category.default">
-        <source>Default</source>
+        <source>default</source>
         <target state="translated">Standard</target>
         <note>key: ibexa.fieldtype_page.block.category.default</note>
       </trans-unit>
@@ -50,6 +55,11 @@
         <source>Location list</source>
         <target state="translated">Standortliste</target>
         <note>key: ibexa.fieldtype_page.block.collection.attributes.locationlist.name</note>
+      </trans-unit>
+      <trans-unit resname="ibexa.fieldtype_page.block.collection.description">
+        <source>Shows a hand-picked, ordered collection of content items.</source>
+        <target state="new">Shows a hand-picked, ordered collection of content items.</target>
+        <note>key: ibexa.fieldtype_page.block.collection.description</note>
       </trans-unit>
       <trans-unit id="4fde8f49b418ee97e6c5281039e5c7e058717edf" resname="ibexa.fieldtype_page.block.collection.name">
         <source>Collection</source>
@@ -71,6 +81,11 @@
         <target state="translated">Limit</target>
         <note>key: ibexa.fieldtype_page.block.contentlist.attributes.limit.name</note>
       </trans-unit>
+      <trans-unit resname="ibexa.fieldtype_page.block.contentlist.description">
+        <source>Lists child content items of a chosen parent, with a configurable limit and offset.</source>
+        <target state="new">Lists child content items of a chosen parent, with a configurable limit and offset.</target>
+        <note>key: ibexa.fieldtype_page.block.contentlist.description</note>
+      </trans-unit>
       <trans-unit id="5357a64cb78bb14d30e33c4cb713761c4a34b5b0" resname="ibexa.fieldtype_page.block.contentlist.name">
         <source>Content List</source>
         <target state="translated">Liste von Inhaltselementen</target>
@@ -80,6 +95,11 @@
         <source>Content</source>
         <target state="translated">Inhalt</target>
         <note>key: ibexa.fieldtype_page.block.embed.attributes.contentId.name</note>
+      </trans-unit>
+      <trans-unit resname="ibexa.fieldtype_page.block.embed.description">
+        <source>Embeds a single content item rendered in a chosen view.</source>
+        <target state="new">Embeds a single content item rendered in a chosen view.</target>
+        <note>key: ibexa.fieldtype_page.block.embed.description</note>
       </trans-unit>
       <trans-unit id="aab2eb6f08815d2af6e84a9bad2ee5da93744bb6" resname="ibexa.fieldtype_page.block.embed.name">
         <source>Embed</source>
@@ -91,6 +111,11 @@
         <target state="translated">Ordner</target>
         <note>key: ibexa.fieldtype_page.block.gallery.attributes.contentId.name</note>
       </trans-unit>
+      <trans-unit resname="ibexa.fieldtype_page.block.gallery.description">
+        <source>Gallery block that displays a selection of content items and products.</source>
+        <target state="new">Gallery block that displays a selection of content items and products.</target>
+        <note>key: ibexa.fieldtype_page.block.gallery.description</note>
+      </trans-unit>
       <trans-unit id="b09ca3cd1910a55fceaea53faae9d53fdcd4630d" resname="ibexa.fieldtype_page.block.gallery.name">
         <source>Gallery</source>
         <target state="translated">Galerie</target>
@@ -100,6 +125,11 @@
         <source>Content</source>
         <target state="translated">Inhalt</target>
         <note>key: ibexa.fieldtype_page.block.richtext.attributes.content.name</note>
+      </trans-unit>
+      <trans-unit resname="ibexa.fieldtype_page.block.richtext.description">
+        <source>Holds formatted rich text authored in the editor.</source>
+        <target state="new">Holds formatted rich text authored in the editor.</target>
+        <note>key: ibexa.fieldtype_page.block.richtext.description</note>
       </trans-unit>
       <trans-unit id="3c11ebc8d3fcba794d4a5c455d3d3ad806f32f88" resname="ibexa.fieldtype_page.block.richtext.name">
         <source>Text</source>
@@ -120,6 +150,11 @@
         <source>URL</source>
         <target state="translated">URL</target>
         <note>key: ibexa.fieldtype_page.block.rss.attributes.url.name</note>
+      </trans-unit>
+      <trans-unit resname="ibexa.fieldtype_page.block.rss.description">
+        <source>Renders entries from an external RSS or Atom feed.</source>
+        <target state="new">Renders entries from an external RSS or Atom feed.</target>
+        <note>key: ibexa.fieldtype_page.block.rss.description</note>
       </trans-unit>
       <trans-unit id="22aca1e468b9ac18da46e70246cd805e09c910b0" resname="ibexa.fieldtype_page.block.rss.name">
         <source>RSS</source>
@@ -156,6 +191,11 @@
         <target state="translated">Snapshots</target>
         <note>key: ibexa.fieldtype_page.block.schedule.attributes.snapshots.name</note>
       </trans-unit>
+      <trans-unit resname="ibexa.fieldtype_page.block.schedule.description">
+        <source>Publishes a queue of content items on a timeline, revealing each at its scheduled moment.</source>
+        <target state="new">Publishes a queue of content items on a timeline, revealing each at its scheduled moment.</target>
+        <note>key: ibexa.fieldtype_page.block.schedule.description</note>
+      </trans-unit>
       <trans-unit id="e6e5487c8514d264ee88b1825cc58639c49408bc" resname="ibexa.fieldtype_page.block.schedule.name">
         <source>Content Scheduler</source>
         <target state="translated">Inhaltsplaner</target>
@@ -166,6 +206,11 @@
         <target state="translated">Inhalt</target>
         <note>key: ibexa.fieldtype_page.block.tag.attributes.content.name</note>
       </trans-unit>
+      <trans-unit resname="ibexa.fieldtype_page.block.tag.description">
+        <source>Embeds a raw HTML or script snippet directly into the page.</source>
+        <target state="new">Embeds a raw HTML or script snippet directly into the page.</target>
+        <note>key: ibexa.fieldtype_page.block.tag.description</note>
+      </trans-unit>
       <trans-unit id="8b5a281b18b0420c2e1f8a177a766cb1bb72f6e7" resname="ibexa.fieldtype_page.block.tag.name">
         <source>Code</source>
         <target state="translated">Code</target>
@@ -175,6 +220,11 @@
         <source>Video</source>
         <target state="translated">Video</target>
         <note>key: ibexa.fieldtype_page.block.video.attributes.contentId.name</note>
+      </trans-unit>
+      <trans-unit resname="ibexa.fieldtype_page.block.video.description">
+        <source>Plays a video from a referenced content item.</source>
+        <target state="new">Plays a video from a referenced content item.</target>
+        <note>key: ibexa.fieldtype_page.block.video.description</note>
       </trans-unit>
       <trans-unit id="4d22c0c6a4a33607fcc1dd652fce310ad9a098f7" resname="ibexa.fieldtype_page.block.video.name">
         <source>Video</source>
@@ -188,27 +238,27 @@
       </trans-unit>
       <trans-unit id="a076902011701514e528979b37c43de1874ed0be" resname="item.unselect_all">
         <source>Unselect all</source>
-        <target state="translated">Alle abwählen</target>
+        <target state="translated">Auswahl für alle aufheben</target>
         <note>key: item.unselect_all</note>
       </trans-unit>
       <trans-unit id="c4e31f9ecf2ec3e3387e0f0e39e0bf6da6119d72" resname="landing_page_ft.block_id_fetch.failed">
         <source>Unable to fetch block with ID "%blockId%"</source>
-        <target state="translated">Block mit ID "%blockId% " kann nicht abgerufen werden</target>
+        <target state="translated">Block mit ID „%blockId%“ kann nicht abgerufen werden</target>
         <note>key: landing_page_ft.block_id_fetch.failed</note>
       </trans-unit>
       <trans-unit id="2e3afabe437a888c663498e7bb86dba37c35fdcd" resname="landingpage.no_preview">
         <source>To get preview, choose site context and go to "View" tab or click the "Preview" button.</source>
-        <target state="translated">Um eine Vorschau zu erhalten, wählen Sie den Seitenkontext und gehen Sie zum "Ansicht"-Tab oder klicken Sie auf "Vorschau".</target>
+        <target state="translated">Um eine Vorschau zu erhalten, wählen Sie den Site Kontext und gehen Sie auf die Registerkarte „Ansicht“ oder klicken Sie auf die Schaltfläche „Vorschau“.</target>
         <note>key: landingpage.no_preview</note>
       </trans-unit>
       <trans-unit id="3260a01f8efbce6ccf489c4e3052e65accc2091d" resname="landingpage.unavailable_preview">
         <source>Preview isn't available.</source>
-        <target state="translated">Die Vorschau ist nicht verfügbar.</target>
+        <target state="translated">Vorschau ist nicht verfügbar.</target>
         <note>key: landingpage.unavailable_preview</note>
       </trans-unit>
       <trans-unit id="4e6b467aeed03b748276c99091952733f2ab538c" resname="layouts.select_layouts">
         <source>Select layouts</source>
-        <target state="translated">Layout auswählen</target>
+        <target state="translated">Layouts auswählen</target>
         <note>key: layouts.select_layouts</note>
       </trans-unit>
     </body>
