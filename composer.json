@@ -13,5 +13,7 @@
     },
     "replace": {
         "ibexa/i18n": "self.version"
-    }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
 }
