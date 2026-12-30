@@ -28,17 +28,17 @@
       </trans-unit>
       <trans-unit id="880e3b4cb887080aa6b36e5c34a56a6714eb25e6" resname="msg.newsletter_subscribed">
         <source>You have been subscribed to the newsletter: %id%</source>
-        <target state="translated">Sei stato iscritto alla newsletter:% id%</target>
+        <target state="translated">Sei stato iscritto alla newsletter: %id%</target>
         <note>key: msg.newsletter_subscribed</note>
       </trans-unit>
       <trans-unit id="79e28d04b6b241cc2149c05d199cba9d278ac060" resname="msg.newsletter_subscribed_error">
         <source>Error occured when subscribing to the newsletter: %id%</source>
-        <target state="translated">Si è verificato un errore durante l'iscrizione alla newsletter:% id%</target>
+        <target state="translated">Si è verificato un errore durante l'iscrizione alla newsletter: %id%</target>
         <note>key: msg.newsletter_subscribed_error</note>
       </trans-unit>
       <trans-unit id="1c8c7a8af9492d9ecb597e30b33569faca1eff44" resname="msg.newsletter_unsubscribed">
         <source>You have been unsubscribed from the newsletter: %id%</source>
-        <target state="translated">Sei stato cancellato dalla newsletter:% id%</target>
+        <target state="translated">Sei stato cancellato dalla newsletter: %id%</target>
         <note>key: msg.newsletter_unsubscribed</note>
       </trans-unit>
       <trans-unit id="06dd481a95b42b805dd86fc07ea5ccf342032a69" resname="msg.newsletter_unsubscribed_globally">

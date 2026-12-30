@@ -28,12 +28,12 @@
       </trans-unit>
       <trans-unit id="14bf2f86fe3ff46636bfc648aba65c4ea4284881" resname="Basket with ID: %basketId% not found">
         <source>Basket with ID: %basketId% not found</source>
-        <target state="translated">Carrello con Id:% basketId% non trovato</target>
+        <target state="translated">Carrello con Id: %basketId% non trovato</target>
         <note>key: Basket with ID: %basketId% not found</note>
       </trans-unit>
       <trans-unit id="90ca26538127d49610edcef0bc6f52cba1027d82" resname="Basket with basket id %basketid% was deleted.">
         <source>Basket with basket id %basketid% was deleted.</source>
-        <target state="translated">Il carrello con Id carrello% basketid% è stato eliminato.</target>
+        <target state="translated">Il carrello con Id carrello %basketid% è stato eliminato.</target>
         <note>key: Basket with basket id %basketid% was deleted.</note>
       </trans-unit>
       <trans-unit id="7d7f408d7c2f5a7b086f59c33d239dbfeb4f78c5" resname="Browse...">
@@ -168,12 +168,12 @@
       </trans-unit>
       <trans-unit id="9d2a9f0a31db1c658c1c486cdbe3ff84da6e1f3a" resname="Order for basket: %basketId% has been deleted successfully.">
         <source>Order for basket: %basketId% has been deleted successfully.</source>
-        <target state="translated">Ordine per il carrello:% basketId% è stato eliminato correttamente.</target>
+        <target state="translated">Ordine per il carrello: %basketId% è stato eliminato correttamente.</target>
         <note>key: Order for basket: %basketId% has been deleted successfully.</note>
       </trans-unit>
       <trans-unit id="c95b4a4292a043e6e35b17abe3083e1a51c74b60" resname="Order for basket: %basketId% has been processed successfully, Order-ID: %orderId%">
         <source>Order for basket: %basketId% has been processed successfully, Order-ID: %orderId%</source>
-        <target state="translated">L'ordine per il carrello:% basketId% è stato elaborato correttamente, Id ordine:% orderId%</target>
+        <target state="translated">L'ordine per il carrello: %basketId% è stato elaborato correttamente, Id ordine: %orderId%</target>
         <note>key: Order for basket: %basketId% has been processed successfully, Order-ID: %orderId%</note>
       </trans-unit>
       <trans-unit id="0e55fb3b04e225d83af1a64ec1cedc121fb61c32" resname="Payment method">
@@ -198,7 +198,7 @@
       </trans-unit>
       <trans-unit id="8bc1ebf512569e098d6e59cac4c33676bdf3b9b6" resname="Prices can not be calculated for %sku% %variantCode%!">
         <source>Prices can not be calculated for %sku% %variantCode%!</source>
-        <target state="translated">I prezzi non possono essere calcolati per% sku%% variantCode%!</target>
+        <target state="translated">I prezzi non possono essere calcolati per %sku% %variantCode%!</target>
         <note>key: Prices can not be calculated for %sku% %variantCode%!</note>
       </trans-unit>
       <trans-unit id="9456d3ce22ab335b9351bce2061f8a54de663703" resname="Proceed to checkout">
@@ -258,7 +258,7 @@
       </trans-unit>
       <trans-unit id="e31bbe2dd462100e3c1f3a68c3527be932eaab0b" resname="Product: %sku%, %name% added to your %basketType%|wishList">
         <source>Product: %sku%, %name% added to your wishlist</source>
-        <target state="translated">Prodotto:% sku%,% name% aggiunto alla tua lista dei desideri</target>
+        <target state="translated">Prodotto: %sku%, %name% aggiunto alla tua lista dei desideri</target>
         <note>key: Product: %sku%, %name% added to your %basketType%|wishList</note>
       </trans-unit>
       <trans-unit id="9286be6122025f408635f46bae18700124d893db" resname="Products were added to the basket">
@@ -333,7 +333,7 @@
       </trans-unit>
       <trans-unit id="40771e32e1d5bb713945ce36cd59b40a39320ef7" resname="Subtotal %vat% VAT">
         <source>Subtotal %vat% VAT</source>
-        <target state="translated">Subtotale% iva% IVA</target>
+        <target state="translated">Subtotale %vat% IVA</target>
         <note>key: Subtotal %vat% VAT</note>
       </trans-unit>
       <trans-unit id="6cad0cd1b5376fa52ed4fa0393099e9c7f4f149c" resname="Summary and Order Confirmation">
@@ -348,32 +348,32 @@
       </trans-unit>
       <trans-unit id="1e7aee9fa1447f160ec79ac3bd1f948ca626aa66" resname="The %value% quantity is %quantity% for product: %name%, %sku% %variantCode%">
         <source>The %value% quantity is %quantity% for product: %name%, %sku% %variantCode%</source>
-        <target state="translated">La quantità% value% quantità è% quantity% per il prodotto:% name%,% sku%% variantCode%</target>
+        <target state="translated">La quantità %value% quantità è %quantity% per il prodotto: %name%, %sku% %variantCode%</target>
         <note>key: The %value% quantity is %quantity% for product: %name%, %sku% %variantCode%</note>
       </trans-unit>
       <trans-unit id="d7ccc00b30b7ab44e951979c8b08128afc11c007" resname="The given quantity %quantity% is not valid for product: %name%,  %sku% %variantCode%">
         <source>The given quantity %quantity% is not valid for product: %name%,  %sku% %variantCode%</source>
-        <target state="translated">La quantità data% quantity% non è valida per il prodotto:% name%,% sku%% variantCode%</target>
+        <target state="translated">La quantità data %quantity% non è valida per il prodotto: %name%, %sku% %variantCode%</target>
         <note>key: The given quantity %quantity% is not valid for product: %name%,  %sku% %variantCode%</note>
       </trans-unit>
       <trans-unit id="e2a5da6deecbf01f0a50ae697347132f92657621" resname="The item: %sku% %varCode% is discontinued and not available anymore. It was deleted from the basket.">
         <source>The item: %sku% %varCode% is discontinued and not available anymore. It was deleted from the basket.</source>
-        <target state="translated">L'elemento:% sku%% varCode% è fuori produzione e non è più disponibile. È stato eliminato dal carrello.</target>
+        <target state="translated">L'elemento: %sku% %varCode% è fuori produzione e non è più disponibile. È stato eliminato dal carrello.</target>
         <note>key: The item: %sku% %varCode% is discontinued and not available anymore. It was deleted from the basket.</note>
       </trans-unit>
       <trans-unit id="af625a7f99719b4905074cc2afba437f67b65d4b" resname="The item: %sku% %varCode% is discontinued and only %quantity% items are available.">
         <source>The item: %sku% %varCode% is discontinued and only %quantity% items are available.</source>
-        <target state="translated">L'articolo:% sku%% varCode% è fuori produzione e sono disponibili solo articoli% quantity%.</target>
+        <target state="translated">L'articolo: %sku% %varCode% è fuori produzione e sono disponibili solo articoli %quantity%.</target>
         <note>key: The item: %sku% %varCode% is discontinued and only %quantity% items are available.</note>
       </trans-unit>
       <trans-unit id="059562a6f3b143de49442d3189d4e8789187739b" resname="The packaging unit is %packagingUnit% for product:  %name%, %sku% %variantCode%">
         <source>The packaging unit is %packagingUnit% for product:  %name%, %sku% %variantCode%</source>
-        <target state="translated">L'unità di imballaggio è% packagingUnit% per il prodotto:% name%,% sku%% variantCode%</target>
+        <target state="translated">L'unità di imballaggio è %packagingUnit% per il prodotto: %name%, %sku% %variantCode%</target>
         <note>key: The packaging unit is %packagingUnit% for product:  %name%, %sku% %variantCode%</note>
       </trans-unit>
       <trans-unit id="998e2021f1387d6dfa9a1ef977c06ba4514d96d8" resname="There is no information about the availability for: %sku% %varCode%, but this item is discontinued.">
         <source>There is no information about the availability for: %sku% %varCode%, but this item is discontinued.</source>
-        <target state="translated">Non ci sono informazioni sulla disponibilità per:% sku%% varCode%, ma questo articolo è fuori produzione.</target>
+        <target state="translated">Non ci sono informazioni sulla disponibilità per: %sku% %varCode%, ma questo articolo è fuori produzione.</target>
         <note>key: There is no information about the availability for: %sku% %varCode%, but this item is discontinued.</note>
       </trans-unit>
       <trans-unit id="d716be948f84dad3211817858851c09283290d34" resname="You have already the product: %name%, %sku% %variantCode% in your %basketType%|comparison">
@@ -393,17 +393,17 @@
       </trans-unit>
       <trans-unit id="3c52430eb9e6bb06cd337a822b52de305b7aa614" resname="You have already the product: %sku%, %name% in your %basketType%|comparison">
         <source>You have already the product: %sku%, %name% in your comparison list</source>
-        <target state="translated">Hai già il prodotto:% sku%,% name% nella tua lista di confronto</target>
+        <target state="translated">Hai già il prodotto: %sku%, %name% nella tua lista di confronto</target>
         <note>key: You have already the product: %sku%, %name% in your %basketType%|comparison</note>
       </trans-unit>
       <trans-unit id="50dc8a71d117b77acf641c522b742dd896a3740c" resname="You have already the product: %sku%, %name% in your %basketType%|storedBasket">
         <source>You already have product %sku%, %name% in your stored basket</source>
-        <target state="translated">Hai già il prodotto% sku%,% name% nel carrello memorizzato</target>
+        <target state="translated">Hai già il prodotto %sku%, %name% nel carrello memorizzato</target>
         <note>key: You have already the product: %sku%, %name% in your %basketType%|storedBasket</note>
       </trans-unit>
       <trans-unit id="96019b5781a6715a756a431751598410dcd4877d" resname="You have already the product: %sku%, %name% in your %basketType%|wishList">
         <source>You have already the product: %sku%, %name% in your wishlist</source>
-        <target state="translated">Hai già il prodotto:% sku%,% name% nella tua lista dei desideri</target>
+        <target state="translated">Hai già il prodotto: %sku%, %name% nella tua lista dei desideri</target>
         <note>key: You have already the product: %sku%, %name% in your %basketType%|wishList</note>
       </trans-unit>
       <trans-unit id="8d302598ac4b24c40a15f5ae55a739051039b0ac" resname="You have following items in your %basket_type%|storedBasket">
@@ -443,7 +443,7 @@
       </trans-unit>
       <trans-unit id="c7d4efee746ed353828d435cc67f6bf174959dac" resname="Your order amount must reach at least: %amount% %currency%">
         <source>Your order amount must reach at least: %amount% %currency%</source>
-        <target state="translated">L'importo del tuo ordine deve raggiungere almeno:% amount%% currency%</target>
+        <target state="translated">L'importo del tuo ordine deve raggiungere almeno: %amount% %currency%</target>
         <note>key: Your order amount must reach at least: %amount% %currency%</note>
       </trans-unit>
       <trans-unit id="98aa64de7bc791f7b8c35fe219bbf89820ebaf9e" resname="Your order number is">
@@ -578,7 +578,7 @@
       </trans-unit>
       <trans-unit id="e87b2f769f04e37c2910ea516ce9d139502a47ef" resname="basket_summary.vat">
         <source>VAT (%vat%%)</source>
-        <target state="translated">IVA (% iva %%)</target>
+        <target state="translated">IVA (%vat%%)</target>
         <note>key: basket_summary.vat</note>
       </trans-unit>
       <trans-unit id="230715946215cec7028ddf24fcef779ccbd0daf9" resname="button.order">
@@ -915,7 +915,7 @@
       </trans-unit>
       <trans-unit id="67f2780c4e375d06c1737626c9f828052481a03a" resname="msg.max_amount_payment_error">
         <source>Your order exceeded the maximum allowed amount of %maxAmount%. Please contact our customer support!</source>
-        <target state="translated">Il tuo ordine ha superato l'importo massimo consentito di% maxAmount%. Si prega di contattare il nostro servizio clienti!</target>
+        <target state="translated">Il tuo ordine ha superato l'importo massimo consentito di %maxAmount%. Si prega di contattare il nostro servizio clienti!</target>
         <note>key: msg.max_amount_payment_error</note>
       </trans-unit>
       <trans-unit id="7b52d1f558efee98c47e10c4595a6142e84d4399" resname="msg.order_button_accept_all">
@@ -930,7 +930,7 @@
       </trans-unit>
       <trans-unit id="c49a8318ae253e81381b6a2347e9f37d3b5b86af" resname="msg.prices_changed_before_ordering">
         <source><![CDATA[Attention, the price for the products: %skuList% has been changed in our system. Please visit your <a href='%basketUrl%'>basket</a>, where you can possibly delete them.]]></source>
-        <target state="translated"><![CDATA[Attenzione, il prezzo dei prodotti:% skuList% è stato modificato nel nostro sistema. Visita il tuo <a href='%basketUrl%'> carrello </a>, dove puoi eventualmente eliminarli.]]></target>
+        <target state="translated"><![CDATA[Attenzione, il prezzo dei prodotti: %skuList% è stato modificato nel nostro sistema. Visita il tuo <a href='%basketUrl%'> carrello </a>, dove puoi eventualmente eliminarli.]]></target>
         <note>key: msg.prices_changed_before_ordering</note>
       </trans-unit>
       <trans-unit id="17e113685d39d9a7b762319af9761a11152657dc" resname="msg.prices_changed_confirm_basket">
