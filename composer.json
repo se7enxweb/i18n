@@ -1,7 +1,7 @@
 {
     "name": "ibexa/i18n",
     "description": "Ibexa translations",
-    "license": "(GPL-2.0-only or proprietary)",
+    "license": "GPL-2.0-or-later",
     "require": {
         "ibexa/core": "~5.0.0@dev"
     },
