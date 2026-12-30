@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/i18n",
     "description": "Ibexa translations",
-    "license": "(GPL-2.0-only or proprietary)",
+    "license": "GPL-2.0-or-later",
     "require": {
         "se7enxweb/exponential-platform-dxp-core": "^4.6.33.1"
     },
