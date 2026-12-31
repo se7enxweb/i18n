@@ -8,7 +8,7 @@
     <body>
       <trans-unit id="975583db6fc6ff72b8ea984fd3ca63b67d26ac79" resname="Product: %name%, %sku% %variantCode% is not available and was removed from your %basketType%">
         <source>Product: %name%, %sku% %variantCode% is not available and was removed from your %basketType%</source>
-        <target state="translated">Prodotto:% name%,% sku%% variantCode% non è disponibile ed è stato rimosso dal tuo% basketType%</target>
+        <target state="translated">Prodotto: %name%, %sku% %variantCode% non è disponibile ed è stato rimosso dal tuo %basketType%</target>
         <note>key: Product: %name%, %sku% %variantCode% is not available and was removed from your %basketType%</note>
       </trans-unit>
       <trans-unit id="c4585d93fc5565e81f0c7276592ade51c453cd0e" resname="Technical information">

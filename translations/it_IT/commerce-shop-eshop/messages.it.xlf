@@ -8,7 +8,7 @@
     <body>
       <trans-unit id="ceaaff687aa867e9f8325a48aeb288bb15ed900c" resname="%count% items in your basket">
         <source>%count% items in your basket</source>
-        <target state="translated">% count% articoli nel carrello</target>
+        <target state="translated">%count% articoli nel carrello</target>
         <note>key: %count% items in your basket</note>
       </trans-unit>
       <trans-unit id="0b4ca9f65bc89a77d4217838aeaaa072ba0804b5" resname="%count% results">
@@ -18,7 +18,7 @@
       </trans-unit>
       <trans-unit id="3dcad638d088540a2dd7bed653bdadce0b357a55" resname="%vat% VAT">
         <source>%vat% VAT</source>
-        <target state="translated">% iva% IVA</target>
+        <target state="translated">%vat% IVA</target>
         <note>key: %vat% VAT</note>
       </trans-unit>
       <trans-unit id="b293520c0156c5889d1df26ece1e34542c8898ee" resname=", Size|search">
@@ -73,7 +73,7 @@
       </trans-unit>
       <trans-unit id="b922bb3ef862771554e4eb2f2f2cc7ee76dcaafb" resname="Active shopping carts&lt;br&gt;&lt;small&gt;in the last %placeholder% minutes&lt;/small&gt;">
         <source><![CDATA[Active shopping carts<br><small>in the last %placeholder% minutes</small>]]></source>
-        <target state="translated"><![CDATA[Carrelli degli acquisti attivi <br> <small> negli ultimi% segnaposto% minuti </small>]]></target>
+        <target state="translated"><![CDATA[Carrelli degli acquisti attivi <br> <small> negli ultimi %placeholder% minuti </small>]]></target>
         <note>key: Active shopping carts&lt;br&gt;&lt;small&gt;in the last %placeholder% minutes&lt;/small&gt;</note>
       </trans-unit>
       <trans-unit id="69dfe52ce62bb2da35d43e4d5f6fdc361b9829ea" resname="Add Another Input">
@@ -1092,7 +1092,7 @@
       </trans-unit>
       <trans-unit id="8d7e18d9313728942bd3571a69ff8cd7d86e95ef" resname="Not Available in the amount: %amount%, Stock: %stockNumeric%">
         <source>Not Available in the amount: %amount%, Stock: %stockNumeric%</source>
-        <target state="translated">Non disponibile nella quantità:% amount%, Stock:% stockNumeric%</target>
+        <target state="translated">Non disponibile nella quantità: %amount%, Stock: %stockNumeric%</target>
         <note>key: Not Available in the amount: %amount%, Stock: %stockNumeric%</note>
       </trans-unit>
       <trans-unit id="2b10f497394ddf7f2ceead54d0005bffb2b7a326" resname="Not Available in this amount">
@@ -1107,7 +1107,7 @@
       </trans-unit>
       <trans-unit id="16d5f9dca5983670eecb9f80ff720b611795d1a3" resname="Occured in file %file% line %line%">
         <source>Occured in file %file% line %line%</source>
-        <target state="translated">Si è verificato nel file% file% line% line%</target>
+        <target state="translated">Si è verificato nel file %file% line %line%</target>
         <note>key: Occured in file %file% line %line%</note>
       </trans-unit>
       <trans-unit id="5c4b1a4c0772cab30dbe8ee5128bd0657f3264bf" resname="Online-Shop">
@@ -1137,7 +1137,7 @@
       </trans-unit>
       <trans-unit id="0f4d2a2d489ef8d6a4b56f1a9cec1bb845f83759" resname="Packaging Unit: %packageUnit%">
         <source>Packaging Unit: %packageUnit%</source>
-        <target state="translated">Unità di imballaggio:% packageUnit%</target>
+        <target state="translated">Unità di imballaggio: %packageUnit%</target>
         <note>key: Packaging Unit: %packageUnit%</note>
       </trans-unit>
       <trans-unit id="8be3c943b1609fffbfc51aad666d0a04adf83c9d" resname="Password">
@@ -1187,7 +1187,7 @@
       </trans-unit>
       <trans-unit id="8e9e72712f5d184a7b3d7e1a6bb31a40f66ca65b" resname="Please enter between %min% and %max% chars">
         <source>Please enter between %min% and %max% chars</source>
-        <target state="translated">Inserisci tra% min% e% max% caratteri</target>
+        <target state="translated">Inserisci tra %min% e %max% caratteri</target>
         <note>key: Please enter between %min% and %max% chars</note>
       </trans-unit>
       <trans-unit id="0660961025e9cb4378c0860e9febb749d465a0a8" resname="Please fill these fields only if you are a trader.">
@@ -1756,7 +1756,7 @@
       </trans-unit>
       <trans-unit id="b85ae10c9ff6f39f2e5c563b237e5b066caffec9" resname="You can change the password within next %amount% %period%.">
         <source>You can change the password within next %amount% %period%.</source>
-        <target state="translated">Puoi cambiare la password entro il prossimo% amount%% period%.</target>
+        <target state="translated">Puoi cambiare la password entro il prossimo %amount% %period%.</target>
         <note>key: You can change the password within next %amount% %period%.</note>
       </trans-unit>
       <trans-unit id="c158bf98056bb400b66968a8ec670262a6b98c04" resname="You can register here!">
@@ -1978,7 +1978,7 @@
       </trans-unit>
       <trans-unit id="d0f9ead584f5e3a49c130888656db8c3d1ee3541" resname="common.page_count_of_total">
         <source>Page %current_page% of %total_pages%</source>
-        <target state="translated">Pagina% current_page% di% total_pages%</target>
+        <target state="translated">Pagina %current_page% di %total_pages%</target>
         <note>key: common.page_count_of_total</note>
       </trans-unit>
       <trans-unit id="0ca7d0f47c2d1c262855de6f98e625a0efd9405f" resname="common.rma_email_subject">

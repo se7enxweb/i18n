@@ -38,12 +38,12 @@
       </trans-unit>
       <trans-unit id="0a392cbd3e5f19e311136ecdea282b94cf66ca54" resname="Import was canceled: invalid currency %currency% in line %line% for sku: %sku%">
         <source>Import was canceled: invalid currency %currency% in line %line% for sku: %sku%</source>
-        <target state="translated">L'importazione è stata annullata: valuta% valuta% non valida nella riga% riga% per sku:% sku%</target>
+        <target state="translated">L'importazione è stata annullata: valuta %currency% non valida nella riga %line% per sku: %sku%</target>
         <note>key: Import was canceled: invalid currency %currency% in line %line% for sku: %sku%</note>
       </trans-unit>
       <trans-unit id="a98a0122e89b10b5ed590388383e0dc4a6756a14" resname="Import was canceled: invalid customerGroup %group% in line %line% for sku: %sku%">
         <source>Import was canceled: invalid customerGroup %group% in line %line% for sku: %sku%</source>
-        <target state="translated">L'importazione è stata annullata: customerGroup% group% non valido nella riga% line% per lo sku:% sku%</target>
+        <target state="translated">L'importazione è stata annullata: customerGroup %group% non valido nella riga %line% per lo sku: %sku%</target>
         <note>key: Import was canceled: invalid customerGroup %group% in line %line% for sku: %sku%</note>
       </trans-unit>
       <trans-unit id="70ebe9c865ca3d6beb2eeb14e6d05429fc3ed4e0" resname="message.product_not_found">
@@ -58,12 +58,12 @@
       </trans-unit>
       <trans-unit id="01c4ece8574bc929697fe54c0cca66fc720730a9" resname="msg.error_duplicate_entry">
         <source>Duplicate entry found in line %line% of CSV file</source>
-        <target state="translated">Voce duplicata trovata nella riga% riga% del file CSV</target>
+        <target state="translated">Voce duplicata trovata nella riga %line% del file CSV</target>
         <note>key: msg.error_duplicate_entry</note>
       </trans-unit>
       <trans-unit id="6a7d854bff9e6fc4fa657508489592b935288644" resname="msg.error_upload_price_gt_zero_%line%_%sku%">
         <source>Column basic_price must be greater than 0! (line=%line% SKU=%sku%)</source>
-        <target state="translated">Il prezzo base della colonna deve essere maggiore di 0! (riga =% riga% SKU =% sku%)</target>
+        <target state="translated">Il prezzo base della colonna deve essere maggiore di 0! (riga=%line% SKU=%sku%)</target>
         <note>key: msg.error_upload_price_gt_zero_%line%_%sku%</note>
       </trans-unit>
       <trans-unit id="7970e170e8ad711d92d1bda378fac5cc6335aedc" resname="msg.error_upload_sku_empty_%line%">
@@ -73,7 +73,7 @@
       </trans-unit>
       <trans-unit id="f47128f3617cd23aeecdb72609d3717c6cb7f3fa" resname="msg.error_upload_stock_not_negative_%line%_%sku%">
         <source>Column stock must not be negative! (line=%line% SKU=%sku%)%</source>
-        <target state="translated">Lo stock della colonna non deve essere negativo! (riga =% riga% SKU =% sku%)%</target>
+        <target state="translated">Lo stock della colonna non deve essere negativo! (riga=%line% SKU=%sku%)%</target>
         <note>key: msg.error_upload_stock_not_negative_%line%_%sku%</note>
       </trans-unit>
       <trans-unit id="c5e3939b2c0f5ea30e97997cd12f8f0cc803c356" resname="msg.no_price_found">
@@ -83,7 +83,7 @@
       </trans-unit>
       <trans-unit id="f6e4bd90d4a36e9af2a24f459f5838c7bd3b8dad" resname="msg.shipping_cost_name">
         <source>Delivery costs %method% to %country%</source>
-        <target state="translated">Costi di spedizione% method% a % country%</target>
+        <target state="translated">Costi di spedizione %method% a %country%</target>
         <note>key: msg.shipping_cost_name</note>
       </trans-unit>
     </body>

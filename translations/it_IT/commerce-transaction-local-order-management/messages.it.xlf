@@ -8,7 +8,7 @@
     <body>
       <trans-unit id="14bf2f86fe3ff46636bfc648aba65c4ea4284881" resname="Basket with ID: %basketId% not found">
         <source>Basket with ID: %basketId% not found</source>
-        <target state="translated">Carrello con ID:% basketId% non trovato</target>
+        <target state="translated">Carrello con ID: %basketId% non trovato</target>
         <note>key: Basket with ID: %basketId% not found</note>
       </trans-unit>
       <trans-unit id="c25876cd811e3bbba92fe46bf0d80e1b9126f1fa" resname="Error: %error%">
@@ -28,7 +28,7 @@
       </trans-unit>
       <trans-unit id="c95b4a4292a043e6e35b17abe3083e1a51c74b60" resname="Order for basket: %basketId% has been processed successfully, Order-ID: %orderId%">
         <source>Order for basket: %basketId% has been processed successfully, Order-ID: %orderId%</source>
-        <target state="translated">L'ordine per il carrello:% basketId% è stato elaborato correttamente, ID ordine:% orderId%</target>
+        <target state="translated">L'ordine per il carrello: %basketId% è stato elaborato correttamente, ID ordine: %orderId%</target>
         <note>key: Order for basket: %basketId% has been processed successfully, Order-ID: %orderId%</note>
       </trans-unit>
       <trans-unit id="6c26ad19601d9157dc240c857682f416c4581f0f" resname="common.invoice_">
